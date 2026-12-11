@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/AvailabilityVersions/tree/AvailabilityVersions-80.3
+https://github.com/apple-oss-distributions/AvailabilityVersions/tree/AvailabilityVersions-157.2
 
 ## Updating Source
 
