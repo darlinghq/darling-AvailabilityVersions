@@ -19,3 +19,6 @@
   `gen/usr/local/libexec/availability.pl`
   (`gen/System/Library/Frameworks/Kernel.framework/.../AvailabilityVersions.h` is a
   symlink to the first one, as in Apple's `install_symlink`).
+* `availability` differs from Apple's in one line: `VERSION_MAP()` keeps the platforms in
+  declaration order instead of sorting them, because clang warns about designated
+  initializers that are out of order. Keep that change when updating.
