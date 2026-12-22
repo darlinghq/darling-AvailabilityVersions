@@ -235,7 +235,7 @@ class Preprocessor:
     def VERSION_MAP(self, output):
         sets = []
         for set in versions.sets():
-            set_string = ", ".join(sorted({".{} = {}".format(os,osVersion.hex()) for (os,osVersion) in set["platforms"].items()}))
+            set_string = ", ".join(".{} = {}".format(os,osVersion.hex()) for (os,osVersion) in set["platforms"].items())
             sets.append("\t{{ .set = {}, {} }}".format(set["version"].hex(), set_string))
         platform_string = "\n".join(["    uint32_t {} = 0;".format(name) for name in versions.platforms().keys()])  
         output.write("""
