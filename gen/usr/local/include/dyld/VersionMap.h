@@ -20,7 +20,7 @@ struct __attribute__((visibility("hidden"))) VersionSetEntry {
     }
 };
 
-static const std::array<VersionSetEntry, 44> sVersionMap = {{
+static const std::array<VersionSetEntry, 61> sVersionMap = {{
 	{ .set = 0x007db0901, .macos = 0x000a0700, .ios = 0x00050000 },
 	{ .set = 0x007dc0901, .macos = 0x000a0800, .ios = 0x00060000 },
 	{ .set = 0x007dd0901, .macos = 0x000a0900, .ios = 0x00070000 },
@@ -64,7 +64,24 @@ static const std::array<VersionSetEntry, 44> sVersionMap = {{
 	{ .set = 0x007e70901, .macos = 0x000e0000, .ios = 0x00110000, .watchos = 0x000a0000, .tvos = 0x00110000, .bridgeos = 0x00080000, .driverkit = 0x00170000 },
 	{ .set = 0x007e70c01, .macos = 0x000e0100, .ios = 0x00110100, .watchos = 0x000a0100, .tvos = 0x00110100, .bridgeos = 0x00080100, .driverkit = 0x00170100, .visionos = 0x00010000 },
 	{ .set = 0x007e70d01, .macos = 0x000e0200, .ios = 0x00110200, .watchos = 0x000a0200, .tvos = 0x00110200, .bridgeos = 0x00080200, .driverkit = 0x00170200, .visionos = 0x00010000 },
-	{ .set = 0x007e70e01, .macos = 0x000e0300, .ios = 0x00110300, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 }
+	{ .set = 0x007e70e01, .macos = 0x000e0300, .ios = 0x00110300, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e70f01, .macos = 0x000e0400, .ios = 0x00110400, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e71001, .macos = 0x000e0500, .ios = 0x00110500, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e71101, .macos = 0x000e0700, .ios = 0x00110700, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80000, .macos = 0x000f0000, .ios = 0x00120000, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80100, .macos = 0x000f0100, .ios = 0x00120100, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80200, .macos = 0x000f0200, .ios = 0x00120200, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80300, .macos = 0x000f0300, .ios = 0x00120300, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80400, .macos = 0x000f0400, .ios = 0x00120400, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80500, .macos = 0x000f0500, .ios = 0x00120500, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e80600, .macos = 0x000f0600, .ios = 0x00120600, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90000, .macos = 0x001a0000, .ios = 0x001a0000, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90100, .macos = 0x001a0100, .ios = 0x001a0100, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90200, .macos = 0x001a0200, .ios = 0x001a0200, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90300, .macos = 0x001a0300, .ios = 0x001a0300, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90400, .macos = 0x001a0400, .ios = 0x001a0400, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90500, .macos = 0x001a0500, .ios = 0x001a0500, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 },
+	{ .set = 0x007e90600, .macos = 0x001a0600, .ios = 0x001a0600, .watchos = 0x000a0300, .tvos = 0x00110300, .bridgeos = 0x00080300, .driverkit = 0x00170300, .visionos = 0x00010000 }
 }};
 };
 
