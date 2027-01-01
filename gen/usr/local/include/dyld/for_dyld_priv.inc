@@ -60,6 +60,23 @@
 #define DYLD_MACOSX_VERSION_14_1                        0x000e0100
 #define DYLD_MACOSX_VERSION_14_2                        0x000e0200
 #define DYLD_MACOSX_VERSION_14_3                        0x000e0300
+#define DYLD_MACOSX_VERSION_14_4                        0x000e0400
+#define DYLD_MACOSX_VERSION_14_5                        0x000e0500
+#define DYLD_MACOSX_VERSION_14_7                        0x000e0700
+#define DYLD_MACOSX_VERSION_15_0                        0x000f0000
+#define DYLD_MACOSX_VERSION_15_1                        0x000f0100
+#define DYLD_MACOSX_VERSION_15_2                        0x000f0200
+#define DYLD_MACOSX_VERSION_15_3                        0x000f0300
+#define DYLD_MACOSX_VERSION_15_4                        0x000f0400
+#define DYLD_MACOSX_VERSION_15_5                        0x000f0500
+#define DYLD_MACOSX_VERSION_15_6                        0x000f0600
+#define DYLD_MACOSX_VERSION_26_0                        0x001a0000
+#define DYLD_MACOSX_VERSION_26_1                        0x001a0100
+#define DYLD_MACOSX_VERSION_26_2                        0x001a0200
+#define DYLD_MACOSX_VERSION_26_3                        0x001a0300
+#define DYLD_MACOSX_VERSION_26_4                        0x001a0400
+#define DYLD_MACOSX_VERSION_26_5                        0x001a0500
+#define DYLD_MACOSX_VERSION_26_6                        0x001a0600
 
 #define DYLD_IOS_VERSION_2_0                            0x00020000
 #define DYLD_IOS_VERSION_2_1                            0x00020100
@@ -137,6 +154,23 @@
 #define DYLD_IOS_VERSION_17_1                           0x00110100
 #define DYLD_IOS_VERSION_17_2                           0x00110200
 #define DYLD_IOS_VERSION_17_3                           0x00110300
+#define DYLD_IOS_VERSION_17_4                           0x00110400
+#define DYLD_IOS_VERSION_17_5                           0x00110500
+#define DYLD_IOS_VERSION_17_7                           0x00110700
+#define DYLD_IOS_VERSION_18_0                           0x00120000
+#define DYLD_IOS_VERSION_18_1                           0x00120100
+#define DYLD_IOS_VERSION_18_2                           0x00120200
+#define DYLD_IOS_VERSION_18_3                           0x00120300
+#define DYLD_IOS_VERSION_18_4                           0x00120400
+#define DYLD_IOS_VERSION_18_5                           0x00120500
+#define DYLD_IOS_VERSION_18_6                           0x00120600
+#define DYLD_IOS_VERSION_26_0                           0x001a0000
+#define DYLD_IOS_VERSION_26_1                           0x001a0100
+#define DYLD_IOS_VERSION_26_2                           0x001a0200
+#define DYLD_IOS_VERSION_26_3                           0x001a0300
+#define DYLD_IOS_VERSION_26_4                           0x001a0400
+#define DYLD_IOS_VERSION_26_5                           0x001a0500
+#define DYLD_IOS_VERSION_26_6                           0x001a0600
 
 #define DYLD_WATCHOS_VERSION_1_0                        0x00010000
 #define DYLD_WATCHOS_VERSION_2_0                        0x00020000
@@ -402,6 +436,57 @@
 // dyld_2023_SU_D_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 17.3 / macos 14.3 / tvos 17.3 / visionos 1.0 / watchos 10.3
 #define dyld_2023_SU_D_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e70e01}; })
 
+// dyld_2023_SU_E_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 17.4 / macos 14.4 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2023_SU_E_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e70f01}; })
+
+// dyld_2023_SU_F_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 17.5 / macos 14.5 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2023_SU_F_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e71001}; })
+
+// dyld_2023_SU_G_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 17.7 / macos 14.7 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2023_SU_G_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e71101}; })
+
+// dyld_fall_2024_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.0 / macos 15.0 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_fall_2024_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80000}; })
+
+// dyld_2024_SU_B_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.1 / macos 15.1 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_B_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80100}; })
+
+// dyld_2024_SU_C_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.2 / macos 15.2 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_C_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80200}; })
+
+// dyld_2024_SU_D_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.3 / macos 15.3 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_D_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80300}; })
+
+// dyld_2024_SU_E_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.4 / macos 15.4 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_E_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80400}; })
+
+// dyld_2024_SU_F_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.5 / macos 15.5 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_F_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80500}; })
+
+// dyld_2024_SU_G_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 18.6 / macos 15.6 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2024_SU_G_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e80600}; })
+
+// dyld_fall_2025_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.0 / macos 26.0 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_fall_2025_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90000}; })
+
+// dyld_2025_SU_B_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.1 / macos 26.1 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_B_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90100}; })
+
+// dyld_2025_SU_C_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.2 / macos 26.2 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_C_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90200}; })
+
+// dyld_2025_SU_D_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.3 / macos 26.3 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_D_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90300}; })
+
+// dyld_2025_SU_E_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.4 / macos 26.4 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_E_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90400}; })
+
+// dyld_2025_SU_F_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.5 / macos 26.5 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_F_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90500}; })
+
+// dyld_2025_SU_G_os_versions => bridgeos 8.3 / driverkit 23.3 / ios 26.6 / macos 26.6 / tvos 17.3 / visionos 1.0 / watchos 10.3
+#define dyld_2025_SU_G_os_versions                      ({ (dyld_build_version_t){0xffffffff, 0x007e90600}; })
+
 #define dyld_platform_version_macOS_10_0                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_10_0}; })
 #define dyld_platform_version_macOS_10_1                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_10_1}; })
 #define dyld_platform_version_macOS_10_2                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_10_2}; })
@@ -462,6 +547,23 @@
 #define dyld_platform_version_macOS_14_1                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_1}; })
 #define dyld_platform_version_macOS_14_2                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_2}; })
 #define dyld_platform_version_macOS_14_3                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_3}; })
+#define dyld_platform_version_macOS_14_4                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_4}; })
+#define dyld_platform_version_macOS_14_5                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_5}; })
+#define dyld_platform_version_macOS_14_7                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_14_7}; })
+#define dyld_platform_version_macOS_15_0                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_0}; })
+#define dyld_platform_version_macOS_15_1                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_1}; })
+#define dyld_platform_version_macOS_15_2                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_2}; })
+#define dyld_platform_version_macOS_15_3                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_3}; })
+#define dyld_platform_version_macOS_15_4                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_4}; })
+#define dyld_platform_version_macOS_15_5                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_5}; })
+#define dyld_platform_version_macOS_15_6                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_15_6}; })
+#define dyld_platform_version_macOS_26_0                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_0}; })
+#define dyld_platform_version_macOS_26_1                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_1}; })
+#define dyld_platform_version_macOS_26_2                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_2}; })
+#define dyld_platform_version_macOS_26_3                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_3}; })
+#define dyld_platform_version_macOS_26_4                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_4}; })
+#define dyld_platform_version_macOS_26_5                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_5}; })
+#define dyld_platform_version_macOS_26_6                ({ (dyld_build_version_t){PLATFORM_MACOS, DYLD_MACOSX_VERSION_26_6}; })
 
 #define dyld_platform_version_iOS_2_0                   ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_2_0}; })
 #define dyld_platform_version_iOS_2_1                   ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_2_1}; })
@@ -539,6 +641,23 @@
 #define dyld_platform_version_iOS_17_1                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_1}; })
 #define dyld_platform_version_iOS_17_2                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_2}; })
 #define dyld_platform_version_iOS_17_3                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_3}; })
+#define dyld_platform_version_iOS_17_4                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_4}; })
+#define dyld_platform_version_iOS_17_5                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_5}; })
+#define dyld_platform_version_iOS_17_7                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_17_7}; })
+#define dyld_platform_version_iOS_18_0                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_0}; })
+#define dyld_platform_version_iOS_18_1                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_1}; })
+#define dyld_platform_version_iOS_18_2                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_2}; })
+#define dyld_platform_version_iOS_18_3                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_3}; })
+#define dyld_platform_version_iOS_18_4                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_4}; })
+#define dyld_platform_version_iOS_18_5                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_5}; })
+#define dyld_platform_version_iOS_18_6                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_18_6}; })
+#define dyld_platform_version_iOS_26_0                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_0}; })
+#define dyld_platform_version_iOS_26_1                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_1}; })
+#define dyld_platform_version_iOS_26_2                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_2}; })
+#define dyld_platform_version_iOS_26_3                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_3}; })
+#define dyld_platform_version_iOS_26_4                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_4}; })
+#define dyld_platform_version_iOS_26_5                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_5}; })
+#define dyld_platform_version_iOS_26_6                  ({ (dyld_build_version_t){PLATFORM_IOS, DYLD_IOS_VERSION_26_6}; })
 
 #define dyld_platform_version_watchOS_1_0               ({ (dyld_build_version_t){PLATFORM_WATCHOS, DYLD_WATCHOS_VERSION_1_0}; })
 #define dyld_platform_version_watchOS_2_0               ({ (dyld_build_version_t){PLATFORM_WATCHOS, DYLD_WATCHOS_VERSION_2_0}; })

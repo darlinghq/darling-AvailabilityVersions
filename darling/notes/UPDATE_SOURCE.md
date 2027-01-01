@@ -22,3 +22,8 @@
 * `availability` differs from Apple's in one line: `VERSION_MAP()` keeps the platforms in
   declaration order instead of sorting them, because clang warns about designated
   initializers that are out of order. Keep that change when updating.
+* The sets from 2023.15.1 to 2025.6.0 in `availability.dsl` are ours (measured, with our own names), not
+  Apple's. Compare them with Apple's when Apple publishes a newer AvailabilityVersions.
+  Only macOS and iOS were added. tvOS and watchOS were measured too (simulators, up to 26.5 only) and are left out on
+  purpose, as no Darling program runs as them: their columns repeat the last published version, too old for the new
+  sets. bridgeOS, DriverKit and visionOS weren't measured.

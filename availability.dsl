@@ -341,3 +341,58 @@ version     watchos             10.3
 version     bridgeos            8.3
 version     driverkit           23.3
 set         2023_SU_D           2023.14.1    23.3.0
+
+# The sets below were measured by Darling on macOS 26.7.3 with exported dyld calls; names and platforms are chosen by us, not Apple's.
+# tvOS and watchOS were measured too (simulators, up to 26.5 only) and are left out on purpose, as no Darling program runs as
+# them: their columns repeat the last published version, too old for these sets. bridgeOS, DriverKit and visionOS weren't measured.
+version     macos               14.4
+version     ios                 17.4
+set         2023_SU_E           2023.15.1   0.0
+version     macos               14.5
+version     ios                 17.5
+set         2023_SU_F           2023.16.1   0.0
+version     macos               14.7
+version     ios                 17.7
+set         2023_SU_G           2023.17.1   0.0
+version     macos               15.0
+version     ios                 18.0
+set         fall_2024           2024.0.0    0.0
+version     macos               15.1
+version     ios                 18.1
+set         2024_SU_B           2024.1.0    0.0
+version     macos               15.2
+version     ios                 18.2
+set         2024_SU_C           2024.2.0    0.0
+version     macos               15.3
+version     ios                 18.3
+set         2024_SU_D           2024.3.0    0.0
+version     macos               15.4
+version     ios                 18.4
+set         2024_SU_E           2024.4.0    0.0
+version     macos               15.5
+version     ios                 18.5
+set         2024_SU_F           2024.5.0    0.0
+version     macos               15.6
+version     ios                 18.6
+set         2024_SU_G           2024.6.0    0.0
+version     macos               26.0
+version     ios                 26.0
+set         fall_2025           2025.0.0    0.0
+version     macos               26.1
+version     ios                 26.1
+set         2025_SU_B           2025.1.0    0.0
+version     macos               26.2
+version     ios                 26.2
+set         2025_SU_C           2025.2.0    0.0
+version     macos               26.3
+version     ios                 26.3
+set         2025_SU_D           2025.3.0    0.0
+version     macos               26.4
+version     ios                 26.4
+set         2025_SU_E           2025.4.0    0.0
+version     macos               26.5
+version     ios                 26.5
+set         2025_SU_F           2025.5.0    0.0
+version     macos               26.6
+version     ios                 26.6
+set         2025_SU_G           2025.6.0    0.0

@@ -84,6 +84,23 @@
 #define __MAC_14_1                                      140100
 #define __MAC_14_2                                      140200
 #define __MAC_14_3                                      140300
+#define __MAC_14_4                                      140400
+#define __MAC_14_5                                      140500
+#define __MAC_14_7                                      140700
+#define __MAC_15_0                                      150000
+#define __MAC_15_1                                      150100
+#define __MAC_15_2                                      150200
+#define __MAC_15_3                                      150300
+#define __MAC_15_4                                      150400
+#define __MAC_15_5                                      150500
+#define __MAC_15_6                                      150600
+#define __MAC_26_0                                      260000
+#define __MAC_26_1                                      260100
+#define __MAC_26_2                                      260200
+#define __MAC_26_3                                      260300
+#define __MAC_26_4                                      260400
+#define __MAC_26_5                                      260500
+#define __MAC_26_6                                      260600
 /* __MAC__NA is not defined to a value but is used as a token by macros to indicate that the API is unavailable */
 
 #define __IPHONE_2_0                                     20000
@@ -162,6 +179,23 @@
 #define __IPHONE_17_1                                   170100
 #define __IPHONE_17_2                                   170200
 #define __IPHONE_17_3                                   170300
+#define __IPHONE_17_4                                   170400
+#define __IPHONE_17_5                                   170500
+#define __IPHONE_17_7                                   170700
+#define __IPHONE_18_0                                   180000
+#define __IPHONE_18_1                                   180100
+#define __IPHONE_18_2                                   180200
+#define __IPHONE_18_3                                   180300
+#define __IPHONE_18_4                                   180400
+#define __IPHONE_18_5                                   180500
+#define __IPHONE_18_6                                   180600
+#define __IPHONE_26_0                                   260000
+#define __IPHONE_26_1                                   260100
+#define __IPHONE_26_2                                   260200
+#define __IPHONE_26_3                                   260300
+#define __IPHONE_26_4                                   260400
+#define __IPHONE_26_5                                   260500
+#define __IPHONE_26_6                                   260600
 /* __IPHONE__NA is not defined to a value but is used as a token by macros to indicate that the API is unavailable */
 
 #define __WATCHOS_1_0                                    10000
@@ -369,6 +403,23 @@
 #define  MAC_OS_VERSION_14_1                             __MAC_14_1
 #define  MAC_OS_VERSION_14_2                             __MAC_14_2
 #define  MAC_OS_VERSION_14_3                             __MAC_14_3
+#define  MAC_OS_VERSION_14_4                             __MAC_14_4
+#define  MAC_OS_VERSION_14_5                             __MAC_14_5
+#define  MAC_OS_VERSION_14_7                             __MAC_14_7
+#define  MAC_OS_VERSION_15_0                             __MAC_15_0
+#define  MAC_OS_VERSION_15_1                             __MAC_15_1
+#define  MAC_OS_VERSION_15_2                             __MAC_15_2
+#define  MAC_OS_VERSION_15_3                             __MAC_15_3
+#define  MAC_OS_VERSION_15_4                             __MAC_15_4
+#define  MAC_OS_VERSION_15_5                             __MAC_15_5
+#define  MAC_OS_VERSION_15_6                             __MAC_15_6
+#define  MAC_OS_VERSION_26_0                             __MAC_26_0
+#define  MAC_OS_VERSION_26_1                             __MAC_26_1
+#define  MAC_OS_VERSION_26_2                             __MAC_26_2
+#define  MAC_OS_VERSION_26_3                             __MAC_26_3
+#define  MAC_OS_VERSION_26_4                             __MAC_26_4
+#define  MAC_OS_VERSION_26_5                             __MAC_26_5
+#define  MAC_OS_VERSION_26_6                             __MAC_26_6
 
 #endif /* #if (!defined(_POSIX_C_SOURCE) && !defined(_XOPEN_SOURCE)) || defined(_DARWIN_C_SOURCE) */
 
